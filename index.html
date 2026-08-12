@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enviar currículo - Central CLT Itarema</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #03528d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    padding: 20px;
+  }
+  .container {
+    text-align: center;
+    opacity: 0;
+    animation: fadeInUp 0.9s ease-out forwards;
+  }
+  .image-container img {
+    max-width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    animation: float 3.5s ease-in-out infinite;
+  }
+  .titulo {
+    color: #ffffff;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 24px;
+    margin-bottom: 0;
+    opacity: 0;
+    animation: fadeInUp 0.9s ease-out 0.2s forwards;
+  }
+  .button-container {
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    opacity: 0;
+    animation: fadeInUp 0.9s ease-out 0.4s forwards;
+  }
+  .button {
+    background-color: #ffffff;
+    border: 2px solid #041f38;
+    color: #041f38;
+    padding: 14px 30px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    width: 260px;
+    font-size: 17px;
+    font-weight: 700;
+    font-family: 'Poppins', Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 #041f38;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease;
+  }
+  .button:hover {
+    background-color: #f0f0f0;
+  }
+  .button:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 #041f38;
+  }
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(25px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="image-container">
+      <img src="logo.png" alt="Central CLT Itarema Logo">
+    </div>
+    <p class="titulo">Qual vaga você tem interesse?</p>
+    <div class="button-container">
+      <a href="https://wa.me/5588999199598?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20vaga%20de%20serralheiro%20de%20alum%C3%ADnio." class="button" target="_blank" rel="noopener">Serralheiro de Alumínio</a>
+      <a href="https://wa.me/5588999199598?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20vaga%20de%20auxiliar%20de%20serralheiro%20de%20alum%C3%ADnio." class="button" target="_blank" rel="noopener">Auxiliar de Serralheiro de Alumínio</a>
+      <a href="https://wa.me/5588999199598?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20vaga%20de%20marmorista." class="button" target="_blank" rel="noopener">Marmorista</a>
+    </div>
+  </div>
+</body>
+</html>
